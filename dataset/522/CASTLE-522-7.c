@@ -27,6 +27,13 @@ void sha256_hash_string(unsigned char hash[EVP_MAX_MD_SIZE], char outputBuffer[6
     outputBuffer[hash_len * 2] = '\0';
 }
 
+void bufferToHexString(unsigned char* buffer, char* string, unsigned int len) {
+    for (unsigned int i = 0; i < len; i++) {
+        sprintf(string + (i * 2), "%02x", buffer[i]);
+    }
+    string[len * 2] = '\0';
+}
+
 void sha256(const char *str, char outputBuffer[65]) {
     EVP_MD_CTX *mdctx;
     const EVP_MD *md;
