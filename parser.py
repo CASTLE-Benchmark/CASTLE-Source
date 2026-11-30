@@ -345,6 +345,10 @@ with open(json_target, 'w') as f:
         json.dump(dataset, f)
 print(f'Saved JSON: {json_target}')
 
+# Unpack into files for easier access
+for i, test in enumerate(tests):
+    with open(f'repository/CASTLE-{test["id"]}.c', 'w') as f:
+        f.write(test['code'])
 
 # Generate stats
 print('===== STATS =====')
