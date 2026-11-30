@@ -17,4 +17,4 @@ venv:: requirements.txt
 
 # parse the tests into the dataset.json file
 parse::
-	python parse.py
+	python parser.py

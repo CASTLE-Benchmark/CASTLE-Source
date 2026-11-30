@@ -13,7 +13,7 @@ from complexity import maintainability_index, halstead_volume
 
 
 dataset_name = 'CASTLE-Benchmark'
-dataset_version = '1.2'
+dataset_version = '1.3'
 dataset_authors = [
     'Richard A. Dubniczky',
     'Krisztofer Zoltan Horvat',
